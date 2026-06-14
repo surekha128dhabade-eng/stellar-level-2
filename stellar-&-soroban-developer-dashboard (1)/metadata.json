@@ -1,0 +1,6 @@
+{
+  "name": "Stellar & Soroban Developer Dashboard",
+  "description": "A high-performance wallet connector, transaction sender, and Soroban smart contract interaction dashboard on the Stellar Testnet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
